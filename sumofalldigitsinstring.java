@@ -1,0 +1,16 @@
+import java.util.*;
+public class sumofalldigitsinstring {
+    public static void main(String[] args) {
+        
+    Scanner sc= new Scanner(System.in);
+    String input=sc.nextLine();
+    int sum=0;
+    for(char c: input.toCharArray()){
+        if(Character.isDigit(c)){
+            sum+=Character.getNumericValue(c);
+        }
+    }
+    System.out.println(sum);
+    
+}
+}
